@@ -8,8 +8,8 @@
 | **Status** | Completed |
 
 A public showcase copy of my CISC7204 Assignment 02 work. It brings together
-ten executed Jupyter notebooks, five Dash dashboard projects, 224 original
-evidence screenshots, and a written screenshot-description document.
+ten executed Jupyter notebooks, five Dash dashboard projects, 224 evidence
+screenshots, and a written screenshot-description document.
 
 > **Naming note:** `lab01/` and `lab02/` are the two lab handout sets used in
 > Assignment 02. They do **not** mean Assignment 01 and Assignment 02.
@@ -154,7 +154,9 @@ Some Dash dashboard exercises in Modules 04–05 were completed as a two-person
 lab team. This public copy retains the technical work while removing the
 partner's personal identifiers and separate submission archive. No passwords,
 API keys, or private datasets are included. One captured Python warning that
-contained a local environment path was replaced with a neutral message.
+contained a local environment path was replaced with a neutral message. The
+lab-01 screenshots were cropped to remove the local VS Code file explorer and
+window chrome.
 
 ## Limitations
 
